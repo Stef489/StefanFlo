@@ -14,7 +14,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("GitIPAdressen")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+35d6b148d44bd94d70b380b60d3af41b766365f2")]
 [assembly: System.Reflection.AssemblyProductAttribute("GitIPAdressen")]
 [assembly: System.Reflection.AssemblyTitleAttribute("GitIPAdressen")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

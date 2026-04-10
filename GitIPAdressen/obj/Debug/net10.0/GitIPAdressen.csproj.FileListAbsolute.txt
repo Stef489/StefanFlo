@@ -1,0 +1,5 @@
+C:\Users\S.reger\OneDrive - HTL Vöcklabruck\4.Klasse\SWP\IPADRESSENGIT\StefanFlo\GitIPAdressen\GitIPAdressen\obj\Debug\net10.0\GitIPAdressen.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\S.reger\OneDrive - HTL Vöcklabruck\4.Klasse\SWP\IPADRESSENGIT\StefanFlo\GitIPAdressen\GitIPAdressen\obj\Debug\net10.0\GitIPAdressen.AssemblyInfoInputs.cache
+C:\Users\S.reger\OneDrive - HTL Vöcklabruck\4.Klasse\SWP\IPADRESSENGIT\StefanFlo\GitIPAdressen\GitIPAdressen\obj\Debug\net10.0\GitIPAdressen.AssemblyInfo.cs
+C:\Users\S.reger\OneDrive - HTL Vöcklabruck\4.Klasse\SWP\IPADRESSENGIT\StefanFlo\GitIPAdressen\GitIPAdressen\obj\Debug\net10.0\GitIPAdressen.csproj.CoreCompileInputs.cache
+C:\Users\S.reger\OneDrive - HTL Vöcklabruck\4.Klasse\SWP\IPADRESSENGIT\StefanFlo\GitIPAdressen\GitIPAdressen\obj\Debug\net10.0\GitIPAdressen.sourcelink.json
