@@ -1,72 +1,78 @@
 ﻿using System;
+using System.Collections.Generic;
+using System.Net.NetworkInformation;
+using System.Threading.Tasks;
 
 class Program
 {
-    static void Main()
+    static async Task Main(string[] args)
     {
-        string ip = "8.8.8.8";
+        Console.WriteLine("=== Simple IP Scanner ===");
 
-        Console.WriteLine($"Scanning {ip}...");
+        Console.Write("Subnetz eingeben (z.B. 192.168.0): ");
+        string subnet = Console.ReadLine();
 
-        if (PingScanner.IsHostAlive(ip))
+        if (string.IsNullOrWhiteSpace(subnet))
         {
-            Console.WriteLine("Host is ONLINE");
-
-            int[] ports = { 80, 443, 22 };
-
-            foreach (int port in ports)
-            {
-                if (PortScanner.IsPortOpen(ip, port))
-                {
-                    Console.WriteLine($"Port {port} is OPEN");
-                }
-                else
-                {
-                    Console.WriteLine($"Port {port} is CLOSED");
-                }
-            }
+            Console.WriteLine("Ungültiges Subnetz.");
+            return;
         }
-        else
+
+        Console.WriteLine("\nScanning läuft... bitte warten\n");
+
+        var results = await ScanSubnetAsync(subnet);
+
+        Console.WriteLine("\n=== Ergebnis ===");
+
+        foreach (var result in results)
         {
-            Console.WriteLine("Host is OFFLINE");
+            Console.WriteLine($"{result.IP} -> {(result.IsAlive ? "ONLINE" : "offline")}");
         }
+
+        Console.WriteLine("\nFertig.");
+        Console.ReadKey();
     }
-}
-public class PortScanner
-{
-    public static bool IsPortOpen(string ip, int port)
+
+    static async Task<List<IpResult>> ScanSubnetAsync(string subnet)
+    {
+        var tasks = new List<Task<IpResult>>();
+
+        for (int i = 1; i <= 254; i++)
+        {
+            string ip = $"{subnet}.{i}";
+            tasks.Add(PingIpAsync(ip));
+        }
+
+        var results = await Task.WhenAll(tasks);
+        return new List<IpResult>(results);
+    }
+
+    static async Task<IpResult> PingIpAsync(string ip)
     {
         try
         {
-            using (TcpClient client = new TcpClient())
-            {
-                var result = client.BeginConnect(ip, port, null, null);
-                bool success = result.AsyncWaitHandle.WaitOne(500);
+            using var ping = new Ping();
+            var reply = await ping.SendPingAsync(ip, 300);
 
-                return success && client.Connected;
-            }
+            return new IpResult
+            {
+                IP = ip,
+                IsAlive = reply.Status == IPStatus.Success
+            };
         }
         catch
         {
-            return false;
+            return new IpResult
+            {
+                IP = ip,
+                IsAlive = false
+            };
         }
     }
-}
 
-public class PingScanner
-{
-    public static bool IsHostAlive(string ip)
+    class IpResult
     {
-        try
-        {
-            Ping ping = new Ping();
-            PingReply reply = ping.Send(ip, 1000);
-
-            return reply.Status == IPStatus.Success;
-        }
-        catch
-        {
-            return false;
-        }
+        public string IP { get; set; }
+        public bool IsAlive { get; set; }
     }
 }

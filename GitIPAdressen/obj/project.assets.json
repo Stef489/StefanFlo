@@ -8,23 +8,23 @@
     "net10.0": []
   },
   "packageFolders": {
-    "C:\\Users\\f.pichelsberger\\.nuget\\packages\\": {},
+    "C:\\Users\\S.reger\\.nuget\\packages\\": {},
     "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages": {}
   },
   "project": {
     "version": "1.0.0",
     "restore": {
-      "projectUniqueName": "C:\\Users\\f.pichelsberger\\OneDrive - HTL Vöcklabruck\\4AHWII\\SWP\\260410StegerRefanGitIP\\StefanFlo\\GitIPAdressen\\GitIPAdressen.csproj",
+      "projectUniqueName": "C:\\Users\\S.reger\\OneDrive - HTL Vöcklabruck\\4.Klasse\\SWP\\IPADRESSENGIT\\StefanFlo\\GitIPAdressen\\GitIPAdressen\\GitIPAdressen.csproj",
       "projectName": "GitIPAdressen",
-      "projectPath": "C:\\Users\\f.pichelsberger\\OneDrive - HTL Vöcklabruck\\4AHWII\\SWP\\260410StegerRefanGitIP\\StefanFlo\\GitIPAdressen\\GitIPAdressen.csproj",
-      "packagesPath": "C:\\Users\\f.pichelsberger\\.nuget\\packages\\",
-      "outputPath": "C:\\Users\\f.pichelsberger\\OneDrive - HTL Vöcklabruck\\4AHWII\\SWP\\260410StegerRefanGitIP\\StefanFlo\\GitIPAdressen\\obj\\",
+      "projectPath": "C:\\Users\\S.reger\\OneDrive - HTL Vöcklabruck\\4.Klasse\\SWP\\IPADRESSENGIT\\StefanFlo\\GitIPAdressen\\GitIPAdressen\\GitIPAdressen.csproj",
+      "packagesPath": "C:\\Users\\S.reger\\.nuget\\packages\\",
+      "outputPath": "C:\\Users\\S.reger\\OneDrive - HTL Vöcklabruck\\4.Klasse\\SWP\\IPADRESSENGIT\\StefanFlo\\GitIPAdressen\\GitIPAdressen\\obj\\",
       "projectStyle": "PackageReference",
       "fallbackFolders": [
         "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"
       ],
       "configFilePaths": [
-        "C:\\Users\\f.pichelsberger\\AppData\\Roaming\\NuGet\\NuGet.Config",
+        "C:\\Users\\S.reger\\AppData\\Roaming\\NuGet\\NuGet.Config",
         "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.FallbackLocation.config",
         "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.Offline.config"
       ],
