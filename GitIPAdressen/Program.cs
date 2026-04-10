@@ -1,5 +1,37 @@
-﻿using System.Net.Sockets;
+﻿using System;
 
+class Program
+{
+    static void Main()
+    {
+        string ip = "8.8.8.8";
+
+        Console.WriteLine($"Scanning {ip}...");
+
+        if (PingScanner.IsHostAlive(ip))
+        {
+            Console.WriteLine("Host is ONLINE");
+
+            int[] ports = { 80, 443, 22 };
+
+            foreach (int port in ports)
+            {
+                if (PortScanner.IsPortOpen(ip, port))
+                {
+                    Console.WriteLine($"Port {port} is OPEN");
+                }
+                else
+                {
+                    Console.WriteLine($"Port {port} is CLOSED");
+                }
+            }
+        }
+        else
+        {
+            Console.WriteLine("Host is OFFLINE");
+        }
+    }
+}
 public class PortScanner
 {
     public static bool IsPortOpen(string ip, int port)
