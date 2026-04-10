@@ -1,23 +1,23 @@
 {
   "format": 1,
   "restore": {
-    "C:\\Users\\S.reger\\OneDrive - HTL Vöcklabruck\\4.Klasse\\SWP\\IPADRESSENGIT\\StefanFlo\\GitIPAdressen\\GitIPAdressen\\GitIPAdressen.csproj": {}
+    "C:\\Users\\f.pichelsberger\\OneDrive - HTL Vöcklabruck\\4AHWII\\SWP\\260410StegerRefanGitIP\\StefanFlo\\GitIPAdressen\\GitIPAdressen.csproj": {}
   },
   "projects": {
-    "C:\\Users\\S.reger\\OneDrive - HTL Vöcklabruck\\4.Klasse\\SWP\\IPADRESSENGIT\\StefanFlo\\GitIPAdressen\\GitIPAdressen\\GitIPAdressen.csproj": {
+    "C:\\Users\\f.pichelsberger\\OneDrive - HTL Vöcklabruck\\4AHWII\\SWP\\260410StegerRefanGitIP\\StefanFlo\\GitIPAdressen\\GitIPAdressen.csproj": {
       "version": "1.0.0",
       "restore": {
-        "projectUniqueName": "C:\\Users\\S.reger\\OneDrive - HTL Vöcklabruck\\4.Klasse\\SWP\\IPADRESSENGIT\\StefanFlo\\GitIPAdressen\\GitIPAdressen\\GitIPAdressen.csproj",
+        "projectUniqueName": "C:\\Users\\f.pichelsberger\\OneDrive - HTL Vöcklabruck\\4AHWII\\SWP\\260410StegerRefanGitIP\\StefanFlo\\GitIPAdressen\\GitIPAdressen.csproj",
         "projectName": "GitIPAdressen",
-        "projectPath": "C:\\Users\\S.reger\\OneDrive - HTL Vöcklabruck\\4.Klasse\\SWP\\IPADRESSENGIT\\StefanFlo\\GitIPAdressen\\GitIPAdressen\\GitIPAdressen.csproj",
-        "packagesPath": "C:\\Users\\S.reger\\.nuget\\packages\\",
-        "outputPath": "C:\\Users\\S.reger\\OneDrive - HTL Vöcklabruck\\4.Klasse\\SWP\\IPADRESSENGIT\\StefanFlo\\GitIPAdressen\\GitIPAdressen\\obj\\",
+        "projectPath": "C:\\Users\\f.pichelsberger\\OneDrive - HTL Vöcklabruck\\4AHWII\\SWP\\260410StegerRefanGitIP\\StefanFlo\\GitIPAdressen\\GitIPAdressen.csproj",
+        "packagesPath": "C:\\Users\\f.pichelsberger\\.nuget\\packages\\",
+        "outputPath": "C:\\Users\\f.pichelsberger\\OneDrive - HTL Vöcklabruck\\4AHWII\\SWP\\260410StegerRefanGitIP\\StefanFlo\\GitIPAdressen\\obj\\",
         "projectStyle": "PackageReference",
         "fallbackFolders": [
           "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"
         ],
         "configFilePaths": [
-          "C:\\Users\\S.reger\\AppData\\Roaming\\NuGet\\NuGet.Config",
+          "C:\\Users\\f.pichelsberger\\AppData\\Roaming\\NuGet\\NuGet.Config",
           "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.FallbackLocation.config",
           "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.Offline.config"
         ],

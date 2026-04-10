@@ -20,3 +20,21 @@ public class PortScanner
         }
     }
 }
+
+public class PingScanner
+{
+    public static bool IsHostAlive(string ip)
+    {
+        try
+        {
+            Ping ping = new Ping();
+            PingReply reply = ping.Send(ip, 1000);
+
+            return reply.Status == IPStatus.Success;
+        }
+        catch
+        {
+            return false;
+        }
+    }
+}
